@@ -1,0 +1,151 @@
+{
+  "priority": [
+    { "id": "india_men_intl", "label": "India men international", "rank": 1 },
+    { "id": "mumbai_indians", "label": "Mumbai Indians (IPL)", "rank": 2 },
+    { "id": "india_intl_others", "label": "India U19 / A / Women / Rising (international)", "rank": 3 },
+    { "id": "ipl", "label": "Other IPL teams", "rank": 4 },
+    { "id": "mi_wpl", "label": "Mumbai Indians (WPL)", "rank": 5 },
+    { "id": "intl_major", "label": "International: AUS ENG SA NZ WI SL AFG", "rank": 6 },
+    { "id": "wpl", "label": "Other WPL teams", "rank": 7 },
+    { "id": "intl_other", "label": "International: BAN ZIM IRE CAN NAM NEP NED SCO UAE USA", "rank": 8 },
+    { "id": "mumbai_domestic", "label": "Mumbai (Indian domestic)", "rank": 9 },
+    { "id": "maharashtra_domestic", "label": "Maharashtra (Indian domestic)", "rank": 10 },
+    { "id": "indian_domestic", "label": "Other Indian domestic (Ranji / Duleep / Irani / Vijay Hazare / SMA)", "rank": 11 },
+    { "id": "intl_womens", "label": "International women's", "rank": 12 }
+  ],
+  "preferred_domestic_teams": {
+    "mumbai": ["Mumbai"],
+    "maharashtra": ["Maharashtra"]
+  },
+  "completed_front_priority": [
+    { "id": "india_men_intl", "label": "India men international", "rank": 1 },
+    { "id": "india_intl_others", "label": "India U19 / A / Women / Rising (international)", "rank": 2 },
+    { "id": "intl_major", "label": "International men: AUS ENG SA NZ WI SL AFG", "rank": 3 },
+    { "id": "intl_other", "label": "International men: BAN ZIM IRE …", "rank": 4 },
+    { "id": "intl_womens", "label": "International women's", "rank": 5 },
+    { "id": "mumbai_indians", "label": "Mumbai Indians (IPL)", "rank": 6 },
+    { "id": "ipl", "label": "Other IPL teams", "rank": 7 }
+  ],
+  "completed_front_exclude": [
+    "mumbai_domestic",
+    "maharashtra_domestic",
+    "indian_domestic",
+    "mi_wpl",
+    "wpl"
+  ],
+  "ipl_teams": [
+    "Mumbai Indians",
+    "Chennai Super Kings",
+    "Royal Challengers Bengaluru",
+    "Royal Challengers Bangalore",
+    "Kolkata Knight Riders",
+    "Delhi Capitals",
+    "Sunrisers Hyderabad",
+    "Rajasthan Royals",
+    "Punjab Kings",
+    "Gujarat Titans",
+    "Lucknow Super Giants"
+  ],
+  "ipl_aliases": ["MI", "CSK", "RCB", "KKR", "DC", "SRH", "RR", "PBKS", "GT", "LSG"],
+  "wpl_teams": [
+    "Mumbai Indians",
+    "Mumbai Indians Women",
+    "Delhi Capitals",
+    "Royal Challengers Bangalore",
+    "Royal Challengers Bengaluru",
+    "UP Warriorz",
+    "Gujarat Giants",
+    "India Capitals"
+  ],
+  "wpl_markers": [
+    "WPL",
+    "Women's Premier League",
+    "Womens Premier League"
+  ],
+  "ipl_markers": [
+    "IPL",
+    "Indian Premier League"
+  ],
+  "indian_domestic_markers": [
+    "Ranji",
+    "Duleep",
+    "Irani",
+    "Vijay Hazare",
+    "Syed Mushtaq"
+  ],
+  "blocklist_markers": [
+    "Softball",
+    "Super League",
+    "D20",
+    "T10",
+    "Village",
+    "Club",
+    "Corporate",
+    "University",
+    "School",
+    "District",
+    "State League",
+    "Premier League Premiers",
+    "Melbourne Super",
+    "Oman",
+    "Thailand",
+    "Philippines",
+    "Uzbekistan",
+    "Kuwait",
+    "Bahrain",
+    "Saudi",
+    "Qatar",
+    "Hong Kong",
+    "Singapore",
+    "Malaysia",
+    "Italy",
+    "Germany",
+    "Jersey",
+    "Guernsey",
+    "Uganda",
+    "Kenya",
+    "Bhutan",
+    "Maldives",
+    "PNG",
+    "Papua New Guinea"
+  ],
+  "intl_major_nations": [
+    "Australia",
+    "England",
+    "South Africa",
+    "New Zealand",
+    "West Indies",
+    "Sri Lanka",
+    "Afghanistan"
+  ],
+  "intl_other_nations": [
+    "Bangladesh",
+    "Zimbabwe",
+    "Ireland",
+    "Canada",
+    "Namibia",
+    "Nepal",
+    "Netherlands",
+    "Scotland",
+    "UAE",
+    "United Arab Emirates",
+    "USA",
+    "United States"
+  ],
+  "india_others_markers": [
+    "India A",
+    "India Women",
+    "India Womens",
+    "India Women's",
+    "India U19",
+    "India Under-19",
+    "India Under 19",
+    "India Rising",
+    "Rising Stars",
+    "IND-A",
+    "IND A",
+    "IND-W",
+    "IND W",
+    "IND-Womens"
+  ]
+}
