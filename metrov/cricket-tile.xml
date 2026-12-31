@@ -5,6 +5,7 @@
   one line with scroll (prefer long status). Avoid scroll=true on multi-line.
 
   Paste this whole block into MetroV custom tile code.
+  This canary tile reads the Cricbuzz-backed Pages feed.
 -->
 <tile flip="flip" every="6s"
       tap="url:https://m.cricbuzz.com/cricket-match/live-scores"
@@ -12,17 +13,17 @@
       bg-dim="0.2">
 
   <data id="cfront"
-        url="https://SanchezContreraz.github.io/metrov-cricket-tile/live.json"
+        url="https://SanchezContreraz.github.io/metrov-cricket-tile-cricbuzz/live.json"
         path="front"
         every="15m"/>
 
   <data id="cother1"
-        url="https://SanchezContreraz.github.io/metrov-cricket-tile/live.json"
+        url="https://SanchezContreraz.github.io/metrov-cricket-tile-cricbuzz/live.json"
         path="other1"
         every="15m"/>
 
   <data id="cother2"
-        url="https://SanchezContreraz.github.io/metrov-cricket-tile/live.json"
+        url="https://SanchezContreraz.github.io/metrov-cricket-tile-cricbuzz/live.json"
         path="other2"
         every="15m"/>
 
